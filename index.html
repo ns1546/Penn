@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Penn &amp; Row — Independent Marketing Agency</title>
+  <meta name="description" content="Penn &amp; Row is an independent marketing agency in Chicago and Amsterdam. Strategy, identity, packaging, campaigns, and paid media." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23161513'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%23c23b22'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- Subtle uncoated paper grain -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Scroll height driver -->
+  <div class="spacer" id="spacer" aria-hidden="true"></div>
+
+  <!-- Pinned theatrical stage -->
+  <div class="stage" id="stage">
+    <!-- Rising subtle linen backdrop (Act 4) -->
+    <div class="bg-linen" id="bgLinen" aria-hidden="true"></div>
+
+    <!-- Rising espresso ink curtain (Act 5 finale) -->
+    <div class="bg-ink" id="bgInk" aria-hidden="true"></div>
+
+    <!-- Act 1 seamless foreground cutout object (floats straight out of #F4F1EA) -->
+    <div class="hero-object-wrap" id="heroObjWrap" aria-hidden="true">
+      <img src="assets/stage-hero-clean.jpg" alt="" class="hero-object-img" width="1344" height="756" fetchpriority="high" />
+    </div>
+
+    <!-- Act 5 seamless brass printing loupe cutout on exact #161513 -->
+    <div class="dark-object-wrap" id="darkObjWrap" aria-hidden="true">
+      <img src="assets/stage-dark-clean.jpg" alt="" class="dark-object-img" width="1344" height="756" />
+    </div>
+
+    <!-- Design-space scaled frame (1440x900 proportion on desktop) -->
+    <div class="frame" id="frame">
+      <!-- ACT 1: HERO -->
+      <section class="layer act-hero" id="actHero" aria-label="Introduction">
+        <div class="hero-meta rv" style="--i:0">
+          <span class="mono-meta">Chicago &middot; Amsterdam</span>
+          <span class="meta-dot" aria-hidden="true"></span>
+          <span class="mono-meta">Independent since 2014</span>
+        </div>
+
+        <h1 class="serif hero-h1">
+          <span class="rv" style="--i:0">1. <em>Sharp</em></span>
+          <span class="rv" style="--i:1">enough to</span>
+          <span class="rv" style="--i:2">be kept.</span>
+        </h1>
+
+        <p class="hero-sub rv" style="--i:3">
+          Strategy, packaging, campaigns, and paid media.<br />
+          Work built to stay off the discount rack and in people&rsquo;s heads.
+        </p>
+
+        <button type="button" class="pill-btn hero-cta rv" style="--i:4" id="heroScrollBtn">
+          See the work
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 12h15M13 6l6 6-6 6" />
+          </svg>
+        </button>
+
+        <div class="hero-scroll-cue rv" style="--i:5" aria-hidden="true">
+          <span class="mono-meta">Scroll to explore</span>
+          <span class="cue-line"></span>
+        </div>
+      </section>
+
+      <!-- ACT 2: IT ALL SELLS TOGETHER (Floating proof plates + right editorial stack) -->
+      <section class="layer act-craft" id="actCraft" aria-label="How we work">
+        <div class="proof-cluster" id="proofCluster">
+          <button type="button" class="proof-plate proof-1" data-open-case="oakhurst" aria-label="Open Oakhurst Roasters proof">
+            <img src="assets/oakhurst.jpg" alt="Oakhurst Roasters uncoated paper coffee packaging" width="1152" height="864" />
+            <span class="proof-tag mono-meta">01 &middot; Packaging</span>
+          </button>
+          <button type="button" class="proof-plate proof-2" data-open-case="kestrel" aria-label="Open Kestrel Cycling proof">
+            <img src="assets/kestrel.jpg" alt="Kestrel Cycling steel commuter bike campaign photograph" width="864" height="1152" />
+            <span class="proof-tag mono-meta">02 &middot; Campaign</span>
+          </button>
+          <button type="button" class="proof-plate proof-3" data-open-case="vermeer" aria-label="Open Vermeer Hardware proof">
+            <img src="assets/vermeer.jpg" alt="Vermeer Hardware machined brass and bronze door levers" width="1152" height="864" />
+            <span class="proof-tag mono-meta">03 &middot; Identity</span>
+          </button>
+        </div>
+
+        <div class="craft-copy" id="craftCopy">
+          <span class="mono-meta craft-eyebrow">02 / One table</span>
+          <h2 class="serif craft-h2">
+            <span>It all sells</span>
+            <em>together.</em>
+          </h2>
+          <p class="craft-lead">
+            Strategists, designers, writers, and media buyers share one table. No twelve-person status calls, and no handoff from pitch team to strangers.
+          </p>
+          <div class="craft-links">
+            <button type="button" class="craft-chip" data-open-cap="0">Strategy &rarr;</button>
+            <button type="button" class="craft-chip" data-open-cap="1">Identity &amp; Packaging &rarr;</button>
+            <button type="button" class="craft-chip" data-open-cap="2">Campaigns &rarr;</button>
+            <button type="button" class="craft-chip" data-open-cap="3">Paid Media &rarr;</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACT 3: SELECTED WORK (Horizontal scroll-driven filmstrip) -->
+      <section class="layer act-work" id="actWork" aria-label="Selected work">
+        <div class="work-stage-head">
+          <div>
+            <span class="mono-meta work-eyebrow">03 / Selected work</span>
+            <h2 class="serif work-h2">Six recent <em>projects.</em></h2>
+          </div>
+          <div class="work-progress-readout">
+            <span class="mono-meta" id="workCounter">01 &mdash; 06</span>
+            <div class="work-bar" aria-hidden="true"><span id="workBarFill"></span></div>
+          </div>
+        </div>
+
+        <div class="reel-viewport">
+          <div class="reel-track" id="reelTrack">
+            <article class="reel-card">
+              <button type="button" class="reel-btn" data-open-case="oakhurst" id="reelOakhurst">
+                <div class="reel-img-wrap">
+                  <img src="assets/oakhurst.jpg" alt="Oakhurst Roasters coffee bags on travertine" width="1152" height="864" />
+                </div>
+                <div class="reel-meta">
+                  <div class="reel-meta-top">
+                    <span class="mono-meta">01 &middot; 2025</span>
+                    <span class="mono-meta">Brand &middot; Packaging</span>
+                  </div>
+                  <h3 class="serif reel-title">Oakhurst Roasters</h3>
+                  <p class="reel-stat">+38% grocery velocity across 240 stores.</p>
+                </div>
+              </button>
+            </article>
+
+            <article class="reel-card">
+              <button type="button" class="reel-btn" data-open-case="kestrel" id="reelKestrel">
+                <div class="reel-img-wrap">
+                  <img src="assets/kestrel.jpg" alt="Kestrel Cycling steel commuter bike" width="864" height="1152" />
+                </div>
+                <div class="reel-meta">
+                  <div class="reel-meta-top">
+                    <span class="mono-meta">02 &middot; 2025</span>
+                    <span class="mono-meta">Launch &middot; OOH</span>
+                  </div>
+                  <h3 class="serif reel-title">Kestrel Cycling</h3>
+                  <p class="reel-stat">4,200 steel frames sold out in 11 days.</p>
+                </div>
+              </button>
+            </article>
+
+            <article class="reel-card">
+              <button type="button" class="reel-btn" data-open-case="vermeer" id="reelVermeer">
+                <div class="reel-img-wrap">
+                  <img src="assets/vermeer.jpg" alt="Vermeer Hardware brass and bronze levers" width="1152" height="864" />
+                </div>
+                <div class="reel-meta">
+                  <div class="reel-meta-top">
+                    <span class="mono-meta">03 &middot; 2024</span>
+                    <span class="mono-meta">Identity &middot; Print</span>
+                  </div>
+                  <h3 class="serif reel-title">Vermeer Hardware</h3>
+                  <p class="reel-stat">2.4&times; inbound architectural spec requests.</p>
+                </div>
+              </button>
+            </article>
+
+            <article class="reel-card">
+              <button type="button" class="reel-btn" data-open-case="maren" id="reelMaren">
+                <div class="reel-img-wrap">
+                  <img src="assets/maren.jpg" alt="Maren Skincare amber dropper bottles on slate" width="864" height="1152" />
+                </div>
+                <div class="reel-meta">
+                  <div class="reel-meta-top">
+                    <span class="mono-meta">04 &middot; 2024</span>
+                    <span class="mono-meta">Paid Social &middot; Retail</span>
+                  </div>
+                  <h3 class="serif reel-title">Maren Skincare</h3>
+                  <p class="reel-stat">Cut blended CPA from $44 down to $27.</p>
+                </div>
+              </button>
+            </article>
+
+            <article class="reel-card">
+              <button type="button" class="reel-btn" data-open-case="calder" id="reelCalder">
+                <div class="reel-img-wrap">
+                  <img src="assets/calder.jpg" alt="Calder Audio walnut and aluminum turntable" width="1344" height="756" />
+                </div>
+                <div class="reel-meta">
+                  <div class="reel-meta-top">
+                    <span class="mono-meta">05 &middot; 2023</span>
+                    <span class="mono-meta">Naming &middot; Listening Rooms</span>
+                  </div>
+                  <h3 class="serif reel-title">Calder Audio</h3>
+                  <p class="reel-stat">61% direct-to-consumer launch sell-through.</p>
+                </div>
+              </button>
+            </article>
+
+            <article class="reel-card">
+              <button type="button" class="reel-btn" data-open-case="northside" id="reelNorthside">
+                <div class="reel-img-wrap">
+                  <img src="assets/northside.jpg" alt="Northside Provisions glass pantry jars and butcher parcel" width="1152" height="864" />
+                </div>
+                <div class="reel-meta">
+                  <div class="reel-meta-top">
+                    <span class="mono-meta">06 &middot; 2023</span>
+                    <span class="mono-meta">Packaging &middot; Direct Mail</span>
+                  </div>
+                  <h3 class="serif reel-title">Northside Provisions</h3>
+                  <p class="reel-stat">Holiday gift program up $1.8M year over year.</p>
+                </div>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACT 4: STUDIO & FIELD NOTES (On rising warm linen curtain) -->
+      <section class="layer act-studio" id="actStudio" aria-label="About Penn &amp; Row">
+        <div class="studio-media-col">
+          <div class="studio-img-frame">
+            <img src="assets/studio-loft.jpg" alt="Sunlit brick creative loft studio with steel windows and long oak worktable" width="1152" height="864" />
+          </div>
+          <p class="studio-cap">
+            <span class="mono-meta">Fig. 02</span>
+            <span>914 W Fulton Market, Chicago &mdash; second floor, above the bakery.</span>
+          </p>
+        </div>
+
+        <div class="studio-copy-col">
+          <span class="mono-meta studio-eyebrow">04 / The studio</span>
+          <h2 class="serif studio-h2">
+            Built small <em>on purpose.</em>
+          </h2>
+          <p class="studio-body">
+            David Kowalski and Claire Beaumont left holding-company shops in 2014 to build an agency where senior makers stay close to the work. Twenty-eight people across Chicago and Amsterdam. Roughly eight major engagements a year.
+          </p>
+
+          <div class="studio-stats">
+            <div>
+              <strong class="serif">12 yrs</strong>
+              <span class="mono-meta">Founder-owned</span>
+            </div>
+            <div>
+              <strong class="serif">28</strong>
+              <span class="mono-meta">Makers &amp; buyers</span>
+            </div>
+            <div>
+              <strong class="serif">74%</strong>
+              <span class="mono-meta">Retained 3+ yrs</span>
+            </div>
+          </div>
+
+          <div class="studio-notes">
+            <span class="mono-meta notes-label">Field notes</span>
+            <button type="button" class="studio-note-row" data-open-note="guidelines" id="noteGuidelines">
+              <span class="serif">Most brand guidelines die in a shared drive by February.</span>
+              <span class="mono-meta">5m &rarr;</span>
+            </button>
+            <button type="button" class="studio-note-row" data-open-note="paid-social" id="notePaid">
+              <span class="serif">Why your paid social stopped pulling its weight last spring.</span>
+              <span class="mono-meta">4m &rarr;</span>
+            </button>
+            <button type="button" class="studio-note-row" data-open-note="aisle-test" id="noteAisle">
+              <span class="serif">Design for the grocery aisle at six feet, not 400% zoom.</span>
+              <span class="mono-meta">6m &rarr;</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACT 5: FINALE (On rising espresso ink curtain #161513) -->
+      <section class="layer act-finale" id="actFinale" aria-label="Engagement pricing and contact">
+        <h2 class="serif finale-h2">
+          <span>Seriously</span>
+          <span>good <em>work.</em></span>
+        </h2>
+
+        <div class="finale-prices" aria-label="Typical engagements">
+          <button type="button" class="price-row" data-open-cap="1">
+            <span>Brand &amp; Packaging Sprint</span>
+            <span>$45k</span>
+          </button>
+          <button type="button" class="price-row" data-open-cap="2">
+            <span>Full Launch Campaign</span>
+            <span>$85k</span>
+          </button>
+          <button type="button" class="price-row" data-open-cap="3">
+            <span>Media &amp; Creative Retainer</span>
+            <span>$18k / mo</span>
+          </button>
+        </div>
+
+        <div class="finale-ui" id="finaleUi">
+          <button type="button" class="arc-badge" data-open-drawer="briefDrawer" aria-label="Start a project brief">
+            <svg viewBox="0 0 220 200" aria-hidden="true">
+              <defs>
+                <path id="briefArc" d="M18 128a92 92 0 0 1 184 0" />
+              </defs>
+              <text>
+                <textPath href="#briefArc" startOffset="50%" text-anchor="middle">START A NEW BRIEF</textPath>
+              </text>
+              <circle cx="110" cy="128" r="72" fill="none" stroke="currentColor" stroke-width="1.5" />
+              <path d="M84 128h50M120 114l14 14-14 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <button type="button" class="finale-cta" id="finaleBriefBtn" data-open-drawer="briefDrawer">
+            Send us a brief
+          </button>
+        </div>
+
+        <div class="finale-colophon">
+          <div class="colophon-email">
+            <a href="mailto:hello@pennandrow.com">hello@pennandrow.com</a>
+            <button type="button" class="copy-pill" id="copyEmailBtn" data-copy="hello@pennandrow.com">Copy</button>
+          </div>
+          <div class="colophon-meta">
+            <span class="mono-meta">CHI <strong data-clock="chicago">--:--</strong></span>
+            <span class="mono-meta">AMS <strong data-clock="amsterdam">--:--</strong></span>
+            <span class="mono-meta">&copy; 2026 Penn &amp; Row</span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- Fixed Minimal Navigation (auto-inverts on dark curtain!) -->
+  <nav class="nav" id="nav" aria-label="Primary">
+    <button type="button" class="logo" id="navLogo" data-jump-act="0">Penn &amp; Row<span class="dot">.</span></button>
+    <ul class="nav-links">
+      <li><button type="button" data-jump-act="1">Craft</button></li>
+      <li><button type="button" data-jump-act="2">Work</button></li>
+      <li><button type="button" data-open-drawer="capDrawer">Capabilities</button></li>
+      <li><button type="button" data-jump-act="3">About</button></li>
+      <li><button type="button" data-open-note="guidelines">Notes</button></li>
+    </ul>
+    <button type="button" class="signin" id="navBriefBtn" data-open-drawer="briefDrawer">Start a brief</button>
+    <button type="button" class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 7h16M4 12h16M4 17h16" />
+      </svg>
+    </button>
+  </nav>
+
+  <!-- Mobile Dropdown Menu -->
+  <div class="mnav" id="mnav" aria-hidden="true">
+    <button type="button" data-jump-act="0">Intro</button>
+    <button type="button" data-jump-act="1">Craft</button>
+    <button type="button" data-jump-act="2">Selected work</button>
+    <button type="button" data-open-drawer="capDrawer">Capabilities</button>
+    <button type="button" data-jump-act="3">Studio &amp; notes</button>
+    <button type="button" data-jump-act="4">Pricing &amp; contact</button>
+  </div>
+
+  <!-- Left Progress Dot Rail (clickable + auto-inverting!) -->
+  <div class="rail" id="rail" aria-label="Jump to section">
+    <button type="button" class="on" data-jump-act="0" aria-label="Act 1: Intro"></button>
+    <button type="button" data-jump-act="1" aria-label="Act 2: Craft"></button>
+    <button type="button" data-jump-act="2" aria-label="Act 3: Work"></button>
+    <button type="button" data-jump-act="3" aria-label="Act 4: Studio"></button>
+    <button type="button" data-jump-act="4" aria-label="Act 5: Brief"></button>
+  </div>
+
+  <!-- Signature Side Chevrons -->
+  <button type="button" class="chev l hide" id="chevL" aria-label="Previous section">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M15 5l-7 7 7 7" />
+    </svg>
+  </button>
+  <button type="button" class="chev r" id="chevR" aria-label="Next section">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M9 5l7 7-7 7" />
+    </svg>
+  </button>
+
+  <!-- Floating ? / Back-to-top button -->
+  <button type="button" class="help" id="helpBtn" aria-label="Studio info">
+    <span class="ico-q" aria-hidden="true">?</span>
+    <svg class="ico-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5M6 11l6-6 6 6" />
+    </svg>
+  </button>
+
+  <!-- ======================================================================
+       INTERACTIVE DRAWERS (Case Study, Capabilities, Field Notes, Brief, Info)
+       ====================================================================== -->
+
+  <!-- Case Study Drawer -->
+  <div class="drawer-backdrop" id="caseDrawer" role="dialog" aria-modal="true" aria-labelledby="caseTitle" hidden>
+    <div class="drawer-overlay" data-close-drawer="caseDrawer"></div>
+    <div class="drawer-sheet" tabindex="-1">
+      <div class="drawer-head">
+        <div class="drawer-head-meta">
+          <span class="mono-meta" id="caseIdx">Case 01 / 06</span>
+          <span class="mono-meta" id="caseYear">2025</span>
+        </div>
+        <button type="button" class="drawer-close" data-close-drawer="caseDrawer" id="closeCaseBtn">Close &times;</button>
+      </div>
+      <div class="drawer-scroll">
+        <h2 class="serif drawer-h2" id="caseTitle">Client</h2>
+        <p class="drawer-lead" id="caseLead"></p>
+        <div class="drawer-photo"><img id="caseImg" src="" alt="" /></div>
+        <div class="drawer-metrics" id="caseMetrics"></div>
+        <div class="drawer-two-col">
+          <div>
+            <h3 class="mono-meta drawer-sub">The problem</h3>
+            <p id="caseProblem"></p>
+          </div>
+          <div>
+            <h3 class="mono-meta drawer-sub">What we did</h3>
+            <p id="caseApproach"></p>
+          </div>
+        </div>
+        <div class="drawer-tags">
+          <h3 class="mono-meta drawer-sub">Deliverables</h3>
+          <ul id="caseDeliverables"></ul>
+        </div>
+      </div>
+      <div class="drawer-foot">
+        <button type="button" class="mono-btn" id="prevCaseBtn">&larr; Previous</button>
+        <button type="button" class="drawer-action" id="caseToBrief">Ask about similar work &rarr;</button>
+        <button type="button" class="mono-btn" id="nextCaseBtn">Next &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Capabilities Drawer -->
+  <div class="drawer-backdrop" id="capDrawer" role="dialog" aria-modal="true" aria-labelledby="capDrawerTitle" hidden>
+    <div class="drawer-overlay" data-close-drawer="capDrawer"></div>
+    <div class="drawer-sheet drawer-narrow" tabindex="-1">
+      <div class="drawer-head">
+        <span class="mono-meta">Capabilities &amp; terms</span>
+        <button type="button" class="drawer-close" data-close-drawer="capDrawer">Close &times;</button>
+      </div>
+      <div class="drawer-scroll">
+        <h2 class="serif drawer-h2" id="capDrawerTitle">Four things we do properly.</h2>
+        <p class="drawer-lead">No bloated retainers. Same senior makers from kickoff brief to final press check.</p>
+        <div class="cap-list" id="capList"></div>
+      </div>
+      <div class="drawer-foot">
+        <span class="mono-meta">Est. 2014 &middot; Independent</span>
+        <button type="button" class="drawer-action" data-switch-drawer="capDrawer:briefDrawer">Send us a brief &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Field Notes Reading Drawer -->
+  <div class="drawer-backdrop" id="noteDrawer" role="dialog" aria-modal="true" aria-labelledby="noteTitle" hidden>
+    <div class="drawer-overlay" data-close-drawer="noteDrawer"></div>
+    <div class="drawer-sheet drawer-narrow" tabindex="-1">
+      <div class="drawer-head">
+        <span class="mono-meta" id="noteMeta">Field note</span>
+        <button type="button" class="drawer-close" data-close-drawer="noteDrawer">Close &times;</button>
+      </div>
+      <article class="drawer-scroll essay">
+        <h2 class="serif essay-h2" id="noteTitle"></h2>
+        <p class="mono-meta essay-byline" id="noteByline"></p>
+        <div class="essay-body" id="noteBody"></div>
+      </article>
+      <div class="drawer-foot">
+        <span class="mono-meta">Penn &amp; Row Field Notes</span>
+        <button type="button" class="drawer-action" data-switch-drawer="noteDrawer:briefDrawer">Disagree? Write us &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Brief / Contact Drawer (Espresso Dark!) -->
+  <div class="drawer-backdrop" id="briefDrawer" role="dialog" aria-modal="true" aria-labelledby="briefTitle" hidden>
+    <div class="drawer-overlay" data-close-drawer="briefDrawer"></div>
+    <div class="drawer-sheet drawer-narrow drawer-dark" tabindex="-1">
+      <div class="drawer-head">
+        <span class="mono-meta">New business</span>
+        <button type="button" class="drawer-close" data-close-drawer="briefDrawer">Close &times;</button>
+      </div>
+      <div class="drawer-scroll">
+        <h2 class="serif drawer-h2" id="briefTitle">Got a brief worth doing <em>properly?</em></h2>
+        <p class="drawer-lead">Two honest paragraphs beats a 40-slide RFP. A partner reads every message and replies within two business days.</p>
+
+        <form id="briefForm" class="brief-form" novalidate>
+          <div class="f-row">
+            <label for="bName">Your name</label>
+            <input type="text" id="bName" placeholder="Tom Halvorsen" autocomplete="name" required />
+            <span class="f-err" id="errName" role="alert"></span>
+          </div>
+          <div class="f-row">
+            <label for="bEmail">Work email</label>
+            <input type="email" id="bEmail" placeholder="tom@company.com" autocomplete="email" required />
+            <span class="f-err" id="errEmail" role="alert"></span>
+          </div>
+          <fieldset class="f-row">
+            <legend>Scope</legend>
+            <div class="chip-group">
+              <label class="f-chip"><input type="checkbox" name="scope" value="Strategy" /><span>Strategy</span></label>
+              <label class="f-chip"><input type="checkbox" name="scope" value="Identity" /><span>Identity</span></label>
+              <label class="f-chip"><input type="checkbox" name="scope" value="Packaging" /><span>Packaging</span></label>
+              <label class="f-chip"><input type="checkbox" name="scope" value="Campaign" /><span>Campaign</span></label>
+              <label class="f-chip"><input type="checkbox" name="scope" value="Paid Media" /><span>Paid Media</span></label>
+            </div>
+          </fieldset>
+          <div class="f-row">
+            <label for="bBudget">Estimated budget</label>
+            <select id="bBudget">
+              <option value="">Select a ballpark</option>
+              <option value="25-50k">$25k &ndash; $50k</option>
+              <option value="50-100k">$50k &ndash; $100k</option>
+              <option value="100-250k">$100k &ndash; $250k</option>
+              <option value="retainer">Quarterly / ongoing</option>
+            </select>
+          </div>
+          <div class="f-row">
+            <label for="bMsg">The short version</label>
+            <textarea id="bMsg" rows="4" placeholder="What are you launching or fixing, and when does it need to land?" required></textarea>
+            <span class="f-err" id="errMsg" role="alert"></span>
+          </div>
+          <button type="submit" class="submit-pill" id="submitBrief">Send the brief &rarr;</button>
+        </form>
+
+        <div class="brief-done" id="briefDone" hidden>
+          <span class="mono-meta done-tag">Received</span>
+          <h3 class="serif">Thanks &mdash; David or Marta will write back within two business days.</h3>
+          <p id="doneSummary"></p>
+          <button type="button" class="mono-btn light" id="resetBriefBtn">Send another note</button>
+        </div>
+
+        <div class="drawer-addresses">
+          <div>
+            <span class="mono-meta">Chicago</span>
+            <p>914 W Fulton Market, Ste 400<br />Chicago, IL 60607</p>
+          </div>
+          <div>
+            <span class="mono-meta">Amsterdam</span>
+            <p>Prinsengracht 412<br />1016 JC Amsterdam</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Studio Info Popover / Drawer (triggered by ?) -->
+  <div class="drawer-backdrop" id="infoDrawer" role="dialog" aria-modal="true" aria-labelledby="infoTitle" hidden>
+    <div class="drawer-overlay" data-close-drawer="infoDrawer"></div>
+    <div class="drawer-sheet drawer-narrow" tabindex="-1">
+      <div class="drawer-head">
+        <span class="mono-meta">Quick directory</span>
+        <button type="button" class="drawer-close" data-close-drawer="infoDrawer">Close &times;</button>
+      </div>
+      <div class="drawer-scroll">
+        <h2 class="serif drawer-h2" id="infoTitle">Who picks up the phone.</h2>
+        <div class="partner-list">
+          <div class="partner-item">
+            <strong class="serif">David Kowalski</strong>
+            <span class="mono-meta">Strategy &middot; Chicago</span>
+            <p>Former print journalist. Still carries a red pen.</p>
+          </div>
+          <div class="partner-item">
+            <strong class="serif">Claire Beaumont</strong>
+            <span class="mono-meta">Creative Direction &middot; Chicago</span>
+            <p>Obsessed with grocery endcaps and honest serif italics.</p>
+          </div>
+          <div class="partner-item">
+            <strong class="serif">Nikhil Rao</strong>
+            <span class="mono-meta">Media &amp; Growth &middot; Chicago</span>
+            <p>Talks clients out of bad ad spend twice a week.</p>
+          </div>
+          <div class="partner-item">
+            <strong class="serif">Marta Ferreira</strong>
+            <span class="mono-meta">Managing Director &middot; Amsterdam</span>
+            <p>Runs European launches, retail rollouts, and production.</p>
+          </div>
+        </div>
+        <div class="info-shortcuts">
+          <span class="mono-meta">Shortcuts</span>
+          <p>Scroll or press side arrows <strong>&lt; / &gt;</strong> to step between acts. Press <strong>Esc</strong> to close any drawer.</p>
+        </div>
+      </div>
+      <div class="drawer-foot">
+        <a href="mailto:hello@pennandrow.com" class="mono-btn">hello@pennandrow.com</a>
+        <button type="button" class="drawer-action" data-switch-drawer="infoDrawer:briefDrawer">Start a brief &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
